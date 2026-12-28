@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/app_color.dart';
 import 'package:islami_application/features/settings/ui/settings_screen.dart';
@@ -8,6 +9,10 @@ class IslamiApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      localizationsDelegates: context.localizationDelegates,
+      supportedLocales: context.supportedLocales,
+      locale: context.locale,
+
       title: "Islami",
       debugShowCheckedModeBanner: false,
       theme: ThemeData(

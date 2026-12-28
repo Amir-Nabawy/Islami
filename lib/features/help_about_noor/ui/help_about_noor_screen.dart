@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/widgets/arrow_item.dart';
 import 'package:islami_application/core/widgets/cart_item.dart';
@@ -29,41 +30,44 @@ class HelpAboutNoorScreen extends StatelessWidget {
             children: [
               ArrowItem(),
               SizedBox(height: 60),
-              TextCenter(text1: "المساعدة وعن نُور", text2: "نحن هنا لمساعدتك"),
+              TextCenter(
+                text1: "help_and_about_islami_key".tr(),
+                text2: "we_are_here_to_help_you_key".tr(),
+              ),
               SizedBox(height: 15),
               CartItem(
-                text1: "الأسئلة الشائعة",
+                text1: "faqs_key".tr(),
                 icon: Icons.favorite_outline,
                 fristIcon: Icons.arrow_back_ios,
               ),
               SizedBox(height: 10),
               CartItem(
-                text1: "تواصل معنا",
+                text1: "contact_us_key".tr(),
                 icon: Icons.person_outline,
                 fristIcon: Icons.arrow_back_ios,
               ),
 
               SizedBox(height: 10),
               CartItem(
-                text1: "الإبلاغ عن مشكلة",
+                text1: "report_an_issue_key".tr(),
                 icon: Icons.notifications_outlined,
                 fristIcon: Icons.arrow_back_ios,
               ),
               SizedBox(height: 10),
               CartItem(
-                text1: "الشروط والأحكام",
+                text1: "terms_and_conditions_key".tr(),
                 icon: Icons.import_contacts_outlined,
                 fristIcon: Icons.arrow_back_ios,
               ),
               SizedBox(height: 10),
               CartItem(
-                text1: "سياسة الخصوصية",
+                text1: "privacy_policy_key".tr(),
                 icon: Icons.import_contacts_outlined,
                 fristIcon: Icons.arrow_back_ios,
               ),
               SizedBox(height: 10),
               CartItem(
-                text1: "قيّم التطبيق",
+                text1: "rate_the_app_key".tr(),
                 icon: Icons.favorite_outline,
                 fristIcon: Icons.arrow_back_ios,
               ),

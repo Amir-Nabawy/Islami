@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/app_color.dart';
 import 'package:islami_application/core/widgets/app_buttom.dart';
@@ -39,7 +40,10 @@ class _DownloadStorageScreenState extends State<DownloadStorageScreen> {
             children: [
               ArrowItem(),
               SizedBox(height: 70),
-              TextCenter(text1: "التنزيل والتخزين", text2: "استمع بدون إنترنت"),
+              TextCenter(
+                text1: "download_and_storage_key".tr(),
+                text2: "listen_offline_key".tr(),
+              ),
               SizedBox(height: 15),
               CartItem(
                 value: count,
@@ -48,45 +52,44 @@ class _DownloadStorageScreenState extends State<DownloadStorageScreen> {
                     count = value;
                   });
                 },
-                text1: "فقط Wi-Fi التنزيل عبر",
-                text2: "توفير باقة الإنترنت",
+                text1: "download_over_wifi_only_key".tr(),
+                text2: "save_mobile_data_key".tr(),
                 icon: Icons.download_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.close,
-                text1: "سورة الفاتحة",
-                text2: "محمد صديق المنشاوى",
+                text1: "surah_al_fatihah_key".tr(),
+                text2: "mohamed_siddiq_al_minshawi_key".tr(),
                 icon: Icons.download_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.close,
-                text1: "سورة البقرة",
-                text2: "محمد صديق المنشاوى",
+                text1: "surah_al_baqarah_key".tr(),
+                text2: "mohamed_siddiq_al_minshawi_key".tr(),
                 icon: Icons.download_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.arrow_back_ios,
-                text1: "جودة الصوت",
-                text2: "عالية",
+                text1: "audio_quality_key".tr(),
+                text2: "high_key".tr(),
                 icon: Icons.import_contacts_outlined,
               ),
               SizedBox(height: 10),
-             
-              
-                AppButtom(  onTap: () {
+
+              AppButtom(
+                onTap: () {
                   Navigator.pushAndRemoveUntil(
                     context,
                     MaterialPageRoute(builder: (context) => SettingScreen()),
                     (e) => false,
                   );
                 },
-                  text: "حذف كل التنزيلات",
-                  textColor: AppColors().backColor,
-                  color: AppColors().darkColor,
-              
+                text: "delete_all_downloads_key".tr(),
+                textColor: AppColors().backColor,
+                color: AppColors().darkColor,
               ),
             ],
           ),

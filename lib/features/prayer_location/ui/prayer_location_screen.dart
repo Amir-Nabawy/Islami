@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/app_color.dart';
 import 'package:islami_application/core/widgets/app_buttom.dart';
@@ -38,7 +39,10 @@ class _PrayerLocationScreenState extends State<PrayerLocationScreen> {
             children: [
               ArrowItem(),
               SizedBox(height: 60),
-              TextCenter(text1: "الصلاة والموقع", text2: "القاهرة، مصر"),
+              TextCenter(
+                text1: "prayer_and_location_key".tr(),
+                text2: "cairo_egypt_key".tr(),
+              ),
               SizedBox(height: 15),
               CartItem(
                 value: count,
@@ -47,39 +51,39 @@ class _PrayerLocationScreenState extends State<PrayerLocationScreen> {
                     count = value;
                   });
                 },
-                text1: "تحديد الموقع تلقائيًا",
-                text2: "باستخدام GPS",
+                text1: "auto_detect_location_key".tr(),
+                text2: "using_gps_key".tr(),
                 icon: Icons.location_on_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.arrow_back_ios,
-                text1: "المدينة",
-                text2: "القاهرة",
+                text1: "city_key".tr(),
+                text2: "cairo_key".tr(),
                 icon: Icons.location_on_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.arrow_back_ios,
 
-                text1: "طريقة الحساب",
-                text2: "الهيئة المصرية العامة للمساحة",
+                text1: "calculation_method_key".tr(),
+                text2: "egyptian_general_authority_of_survey_key".tr(),
                 icon: Icons.calculate_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.arrow_back_ios,
 
-                text1: "مذهب العصر",
-                text2: "الشافعي",
+                text1: "asr_juristic_method_key".tr(),
+                text2: "shafii_key".tr(),
                 icon: Icons.explore_outlined,
               ),
               SizedBox(height: 10),
               CartItem(
                 fristIcon: Icons.arrow_back_ios,
 
-                text1: "تعديل المواقيت يدويًا",
-                text2: "بالدقائق",
+                text1: "manual_time_adjustments_key".tr(),
+                text2: "in_minutes_key".tr(),
                 icon: Icons.notifications_none_outlined,
               ),
               SizedBox(height: 15),
@@ -91,7 +95,7 @@ class _PrayerLocationScreenState extends State<PrayerLocationScreen> {
                     (e) => false,
                   );
                 },
-                text: "حفظ",
+                text: "save_key".tr(),
                 textColor: AppColors().darkColor,
                 color: AppColors().save,
               ),

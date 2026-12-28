@@ -9,7 +9,6 @@ class ArrowItem extends StatelessWidget {
     return Align(
       alignment: AlignmentGeometry.centerLeft,
       child: Container(
-        padding: EdgeInsets.only(left: 11),
         width: 50,
         height: 50,
         decoration: BoxDecoration(
@@ -17,13 +16,12 @@ class ArrowItem extends StatelessWidget {
           shape: BoxShape.circle,
           border: Border.all(color: AppColors().backColor),
         ),
-        child: Center(
-          child: InkWell(
-            onTap: () {
-              Navigator.pop(context);
-            },
-            child: Icon(Icons.arrow_back_ios),
-          ),
+        child: InkWell(
+          customBorder: const CircleBorder(),
+          onTap: () {
+            Navigator.pop(context);
+          },
+          child: Center(child: Icon(Icons.arrow_back_ios_new)),
         ),
       ),
     );

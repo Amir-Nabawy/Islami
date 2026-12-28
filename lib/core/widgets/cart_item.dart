@@ -1,6 +1,7 @@
 // ignore_for_file: use_null_aware_elements
 
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
 import 'package:islami_application/core/app_color.dart';
 
 class CartItem extends StatelessWidget {
@@ -14,7 +15,7 @@ class CartItem extends StatelessWidget {
   final bool? value;
   final void Function(bool)? onChanged;
   final void Function()? onTap;
-
+  final bool? ckick;
   const CartItem({
     super.key,
     this.textIcon,
@@ -26,6 +27,7 @@ class CartItem extends StatelessWidget {
     this.iconMin,
     this.text2,
     this.icon,
+    this.ckick,
     this.fristIcon,
   });
 
@@ -33,6 +35,7 @@ class CartItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: onTap,
+     
       child: Container(
         width: double.infinity,
         padding: EdgeInsets.all(15),
@@ -52,7 +55,8 @@ class CartItem extends StatelessWidget {
         child: Row(
           children: [
             Row(
-              children: [
+              children: [ 
+                if (ckick == true) Icon(Icons.check),
                 if (iconMin != null) Icon(iconMin!),
                 if (iconPles != null) Icon(iconPles!),
               ],

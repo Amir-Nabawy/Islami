@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/app_color.dart';
 import 'package:islami_application/core/widgets/app_buttom.dart';
@@ -15,7 +16,7 @@ class ReadingSettingsScreen extends StatefulWidget {
 }
 
 class _ReadingSettingsScreenState extends State<ReadingSettingsScreen> {
-  bool off = false;
+  bool showTafsir = false;
   bool on = true;
   @override
   Widget build(BuildContext context) {
@@ -36,67 +37,72 @@ class _ReadingSettingsScreenState extends State<ReadingSettingsScreen> {
             top: 50,
             bottom: 20,
           ),
-          child: Column(
-            children: [
-              ArrowItem(),
-              SizedBox(height: 60),
-              TextCenter(text1: "إعدادات القراءة", text2: "قراءة مريحة للعين"),
-              SizedBox(height: 15),
-              PanerCart(),
-              SizedBox(height: 10),
-              CartItem(
-                fristIcon: Icons.arrow_back_ios,
-                text1: "نوع الخط",
-                text2: "عثماني",
-                icon: Icons.import_contacts_outlined,
-              ),
-              SizedBox(height: 10),
-              CartItem(
-                iconPles: Icons.add,
-                iconMin: Icons.remove,
-                text1: "حجم الخط",
-                text2: "متوسط",
-                icon: Icons.format_size,
-              ),
-              SizedBox(height: 10),
-              CartItem(
-                value: off,
-                onChanged: (value) {
-                  setState(() {
-                    off = value;
-                  });
-                },
-                text1: "عرض التفسير",
-                text2: "تحت الآية",
-                icon: Icons.import_contacts_outlined,
-              ),
-              SizedBox(height: 10),
-              CartItem(
-                value: on,
-                onChanged: (value) {
-                  setState(() {
-                    on = value;
-                  });
-                },
-                text1: "إبقاء الشاشة مضاءة",
-                text2: "أثناء القراءة",
-                icon: Icons.light_mode_outlined,
-              ),
-              SizedBox(height: 10),
-              
-                 AppButtom( onTap: () {
-                  Navigator.pushAndRemoveUntil(
-                    context,
-                    MaterialPageRoute(builder: (context) => SettingScreen()),
-                    (e) => false,
-                  );
-                },
-                  text: "حفظ",
+          child: SingleChildScrollView(
+            child: Column(
+              children: [
+                ArrowItem(),
+                SizedBox(height: 60),
+                TextCenter(
+                  text1: "reading_settings_key".tr(),
+                  text2: "eye_friendly_reading_key".tr(),
+                ),
+                SizedBox(height: 15),
+                PanerCart(showTafsir: showTafsir),
+                SizedBox(height: 10),
+                CartItem(
+                  fristIcon: Icons.arrow_back_ios,
+                  text1: "font_type_key".tr(),
+                  text2: "uthmani_key".tr(),
+                  icon: Icons.import_contacts_outlined,
+                ),
+                SizedBox(height: 10),
+                CartItem(
+                  iconPles: Icons.add,
+                  iconMin: Icons.remove,
+                  text1: "font_size_key".tr(),
+                  text2: "medium_key".tr(),
+                  icon: Icons.format_size,
+                ),
+                SizedBox(height: 10),
+                CartItem(
+                  value: showTafsir,
+                  onChanged: (value) {
+                    setState(() {
+                      showTafsir = value;
+                    });
+                  },
+                  text1: "show_tafsir_key".tr(),
+                  text2: "below_the_verse_key".tr(),
+                  icon: Icons.import_contacts_outlined,
+                ),
+                SizedBox(height: 10),
+                CartItem(
+                  value: on,
+                  onChanged: (value) {
+                    setState(() {
+                      on = value;
+                    });
+                  },
+                  text1: "keep_screen_on_key".tr(),
+                  text2: "while_reading_key".tr(),
+                  icon: Icons.light_mode_outlined,
+                ),
+                SizedBox(height: 10),
+
+                AppButtom(
+                  onTap: () {
+                    Navigator.pushAndRemoveUntil(
+                      context,
+                      MaterialPageRoute(builder: (context) => SettingScreen()),
+                      (e) => false,
+                    );
+                  },
+                  text: "save_key".tr(),
                   textColor: AppColors().darkColor,
                   color: AppColors().save,
                 ),
-            
-            ],
+              ],
+            ),
           ),
         ),
       ),

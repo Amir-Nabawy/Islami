@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/widgets/arrow_item.dart';
 import 'package:islami_application/core/widgets/cart_item.dart';
@@ -36,7 +37,10 @@ class SettingScreen extends StatelessWidget {
             children: [
               ArrowItem(),
               SizedBox(height: 50),
-              TextCenter(text1: "الإعدادات", text2: "تجربة تناسبك"),
+              TextCenter(
+                text1: "settings_key".tr(),
+                text2: "an_experience_that_suits_you_key".tr(),
+              ),
               Expanded(
                 child: ListView(
                   children: [
@@ -50,8 +54,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "الحساب والخصوصية",
-                      text2: "البريد وكلمة المرور وحذف الحساب",
+                      text1: "account_and_privacy_key".tr(),
+                      text2: "email_password_and_account_deletion_key".tr(),
                       icon: Icons.person_outlined,
                     ),
 
@@ -66,8 +70,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "الصلاة والموقع",
-                      text2: "القاهرة • الهيئة المصرية",
+                      text1: "prayer_and_location_key".tr(),
+                      text2: "cairo_egyptian_general_authority_key".tr(),
                       icon: Icons.location_on_outlined,
                     ),
                     SizedBox(height: 10),
@@ -81,8 +85,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "الأذان والإشعارات",
-                      text2: "الصوت والتذكيرات",
+                      text1: "athan_and_notifications_key".tr(),
+                      text2: "sound_and_reminders_key".tr(),
                       icon: Icons.notifications_outlined,
                     ),
                     SizedBox(height: 10),
@@ -96,8 +100,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "إعدادات القراءة",
-                      text2: "الخط والحجم ووضع القراءة ",
+                      text1: "reading_settings_key".tr(),
+                      text2: "font_size_and_reading_mode_key".tr(),
                       icon: Icons.import_contacts_outlined,
                     ),
                     SizedBox(height: 10),
@@ -111,8 +115,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "اللغة والمظهر",
-                      text2: "العربية • المظهر الفاتح",
+                      text1: "language_and_appearance_key".tr(),
+                      text2: "arabic_light_theme_key".tr(),
                       icon: Icons.settings_outlined,
                     ),
                     SizedBox(height: 10),
@@ -126,8 +130,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "التنزيل والتخزين",
-                      text2: "Wi-Fi فقط • ٢٤٨ م.ب",
+                      text1: "download_and_storage_key".tr(),
+                      text2: "wifi_only_248_mb_key".tr(),
                       icon: Icons.download_outlined,
                     ),
                     SizedBox(height: 10),
@@ -141,8 +145,8 @@ class SettingScreen extends StatelessWidget {
                         );
                       },
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "المساعدة وعن نُور",
-                      text2: "تواصل معنا • الشروط والخصوصية",
+                      text1: "help_and_about_islami_key".tr(),
+                      text2: "contact_us_terms_and_privacy_key".tr(),
                       icon: Icons.favorite_outline,
                     ),
                   ],

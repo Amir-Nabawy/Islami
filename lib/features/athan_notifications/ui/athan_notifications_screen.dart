@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:islami_application/core/widgets/arrow_item.dart';
 import 'package:islami_application/core/widgets/cart_item.dart';
@@ -42,7 +43,10 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
             children: [
               ArrowItem(),
               SizedBox(height: 50),
-              TextCenter(text1: "الأذان والإشعارات", text2: "لا تفوّتك صلاة"),
+              TextCenter(
+                text1: "athan_and_notifications_key".tr(),
+                text2: "never_miss_a_prayer_key".tr(),
+              ),
               Expanded(
                 child: ListView(
                   children: [
@@ -53,8 +57,8 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           coun = value;
                         });
                       },
-                      text1: "الفجر",
-                      text2: "تنبيه الأذان",
+                      text1: "fajr_key".tr(),
+                      text2: "athan_alert_key".tr(),
                       icon: Icons.notifications_none_outlined,
                     ),
                     SizedBox(height: 10),
@@ -65,8 +69,8 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           counter = value;
                         });
                       },
-                      text1: "الظهر",
-                      text2: "تنبيه الأذان",
+                      text1: "dhuhr_key".tr(),
+                      text2: "athan_alert_key".tr(),
                       icon: Icons.notifications_none_outlined,
                     ),
                     SizedBox(height: 10),
@@ -77,8 +81,8 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           count = value;
                         });
                       },
-                      text1: "العصر",
-                      text2: "تنبيه الأذان",
+                      text1: "asr_key".tr(),
+                      text2: "athan_alert_key".tr(),
                       icon: Icons.notifications_none_outlined,
                     ),
                     SizedBox(height: 10),
@@ -89,8 +93,8 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           on = value;
                         });
                       },
-                      text1: "المغرب",
-                      text2: "تنبيه الأذان",
+                      text1: "maghrib_key".tr(),
+                      text2: "athan_alert_key".tr(),
                       icon: Icons.notifications_none_outlined,
                     ),
                     SizedBox(height: 10),
@@ -101,15 +105,15 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           oon = value;
                         });
                       },
-                      text1: "العشاء",
-                      text2: "تنبيه الأذان",
+                      text1: "isha_key".tr(),
+                      text2: "athan_alert_key".tr(),
                       icon: Icons.notifications_none_outlined,
                     ),
                     SizedBox(height: 10),
                     CartItem(
                       fristIcon: Icons.arrow_back_ios,
-                      text1: "صوت المؤذن",
-                      text2: "الأذان الكامل",
+                      text1: "muazzin_voice_key".tr(),
+                      text2: "full_athan_key".tr(),
                       icon: Icons.favorite_outline,
                     ),
                     SizedBox(height: 10),
@@ -120,8 +124,8 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
                           oun = value;
                         });
                       },
-                      text1: "تذكير الأذكار",
-                      text2: "الصباح والمساء",
+                      text1: "athkar_reminders_key".tr(),
+                      text2: "morning_and_evening_key".tr(),
                       icon: Icons.import_contacts_outlined,
                     ),
                   ],
