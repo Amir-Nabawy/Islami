@@ -18,6 +18,8 @@ class LanguageAppearanceScreen extends StatefulWidget {
 class _LanguageAppearanceScreenState extends State<LanguageAppearanceScreen> {
   String? language;
 
+  bool ckeckDart = true;
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
@@ -92,12 +94,24 @@ class _LanguageAppearanceScreenState extends State<LanguageAppearanceScreen> {
                 text1: "dark_key".tr(),
                 text2: "emerald_and_gold_key".tr(),
                 icon: Icons.bedtime_outlined,
+                ckick: ckeckDart,
+                onTap: () {
+                  setState(() {
+                    ckeckDart = true;
+                  });
+                },
               ),
               SizedBox(height: 10),
               CartItem(
                 text1: "light_key".tr(),
                 text2: "ivory_and_green_key".tr(),
                 icon: Icons.wb_sunny_outlined,
+                ckick: !ckeckDart,
+                onTap: () {
+                  setState(() {
+                    ckeckDart = false;
+                  });
+                },
               ),
               SizedBox(height: 10),
               AppButtom(

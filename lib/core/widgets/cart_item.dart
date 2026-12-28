@@ -35,7 +35,7 @@ class CartItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: onTap,
-     
+
       child: Container(
         width: double.infinity,
         padding: EdgeInsets.all(15),
@@ -44,8 +44,8 @@ class CartItem extends StatelessWidget {
           borderRadius: BorderRadius.circular(25),
           border: Border.all(color: AppColors().backColor),
           gradient: LinearGradient(
-            begin: AlignmentGeometry.centerRight,
-            end: AlignmentGeometry.centerEnd,
+            begin: AlignmentGeometry.center,
+            end: AlignmentGeometry.center,
             colors: [
               Color(0xff134B37).withValues(alpha: .70),
               Color(0xff072319).withValues(alpha: 1),
@@ -55,7 +55,8 @@ class CartItem extends StatelessWidget {
         child: Row(
           children: [
             Row(
-              children: [ 
+              children: [
+
                 if (ckick == true) Icon(Icons.check),
                 if (iconMin != null) Icon(iconMin!),
                 if (iconPles != null) Icon(iconPles!),

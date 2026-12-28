@@ -49,6 +49,7 @@ class _AthanNotificationsScreenState extends State<AthanNotificationsScreen> {
               ),
               Expanded(
                 child: ListView(
+                  padding: EdgeInsets.zero,
                   children: [
                     CartItem(
                       value: coun,
