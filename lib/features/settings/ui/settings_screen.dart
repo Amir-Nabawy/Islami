@@ -43,7 +43,7 @@ class SettingScreen extends StatelessWidget {
               ),
               Expanded(
                 child: ListView(
-                  padding: EdgeInsets.zero,
+                  padding: EdgeInsets.symmetric(vertical: 15),
                   children: [
                     CartItem(
                       onTap: () {
