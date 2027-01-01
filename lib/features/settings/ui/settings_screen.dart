@@ -6,7 +6,7 @@ import 'package:islami_application/core/widgets/text_center.dart';
 import 'package:islami_application/features/account_privacy/ui/account_privacy_screen.dart';
 import 'package:islami_application/features/athan_notifications/ui/athan_notifications_screen.dart';
 import 'package:islami_application/features/download_storage/ui/download_storage_screen.dart';
-import 'package:islami_application/features/help_about_noor/ui/help_about_noor_screen.dart';
+import 'package:islami_application/features/help_about/ui/help_about_noor_screen.dart';
 import 'package:islami_application/features/language_appearance/ui/language_appearance_screen.dart';
 import 'package:islami_application/features/prayer_location/ui/prayer_location_screen.dart';
 import 'package:islami_application/features/reading_settings/ui/reading_settings_screen.dart';
